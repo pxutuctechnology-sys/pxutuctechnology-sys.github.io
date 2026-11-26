@@ -1,5 +1,7 @@
-# Introduccion a las variables en programación
+# pxutuctechnology-sys.github.io
 
-En este proyecto vas aprender sobre el las variables
+Mi página web personal y portafolio tecnológico.
 
+## Proyecto: Introducción a las variables en programación
 
+En este proyecto vas a aprender sobre las variables en programación.
